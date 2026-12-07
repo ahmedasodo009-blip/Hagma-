@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>دعوة افتتاح | هجمة - بلايستيشن وكافيه</title>
+    <meta name="description" content="دعوة رسمية لحضور افتتاح هجمة - بلايستيشن وكافيه يوم الخميس 10/12/2026 في منفلوط. عرض الافتتاح: احجز ساعتين تاخد الساعة التالتة هدية!">
+
+    <!-- وسوم المعاينة الاجتماعية (Open Graph & Twitter) لظهور بطاقة احترافية عند المشاركة على واتساب وفيسبوك -->
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="ar_EG">
+    <meta property="og:site_name" content="هجمة - بلايستيشن وكافيه">
+    <meta property="og:title" content="دعوة افتتاح هجمة - بلايستيشن وكافيه | الخميس 10/12/2026">
+    <meta property="og:description" content="عرض الافتتاح الحصري: احجز ساعتين تاخد الساعة التالتة هدية! العنوان: أسيوط - منفلوط - بجوار خير زمان - أسفل معمل البرج. افتح الدعوة واطبع تذكرتك الآن.">
+    <meta property="og:image" content="GEM_PHOTO_DB089854-19DE-469B-8FAE-4FC51F9E776F_L0_001_B76741EE-F084-4D65-892E-170520E65C0D_8010709D-8DB2-40DF-842B-8F8FBDCB19DD.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="دعوة افتتاح هجمة - بلايستيشن وكافيه">
+    <meta name="twitter:description" content="يوم الخميس 10/12/2026 | احجز ساعتين تاخد الساعة التالتة هدية | أسيوط - منفلوط">
+    <meta name="twitter:image" content="GEM_PHOTO_DB089854-19DE-469B-8FAE-4FC51F9E776F_L0_001_B76741EE-F084-4D65-892E-170520E65C0D_8010709D-8DB2-40DF-842B-8F8FBDCB19DD.png">
+
+    <!-- تحميل Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- خطوط عربية عصرية واضحة -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Tajawal:wght@500;700;800&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        cairo: ['Cairo', 'Tajawal', 'system-ui', 'sans-serif'],
+                        tajawal: ['Tajawal', 'Cairo', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        hajma: {
+                            black: '#0a0a0c',
+                            dark: '#121216',
+                            card: '#18181f',
+                            gold: '#FFC107',
+                            amber: '#FFB300',
+                            psGreen: '#00E676',
+                            psRed: '#FF1744',
+                            psBlue: '#2979FF',
+                            psPink: '#F50057'
+                        }
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'glow': 'glow 2.4s ease-in-out infinite alternate',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px) rotate(0deg)' },
+                            '50%': { transform: 'translateY(-14px) rotate(6deg)' },
+                        },
+                        glow: {
+                            '0%': { boxShadow: '0 0 16px rgba(255, 193, 7, 0.28), inset 0 0 8px rgba(255, 193, 7, 0.08)' },
+                            '100%': { boxShadow: '0 0 34px rgba(255, 193, 7, 0.65), inset 0 0 16px rgba(255, 179, 0, 0.25)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        body {
+            background-color: #0a0a0c;
+            color: #FFFFFF;
+            font-family: 'Cairo', 'Tajawal', system-ui, sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* خلفية شبكية هندسية مستوحاة من عالم الجيمنج */
+        .gaming-grid-bg {
+            background-image: 
+                radial-gradient(circle at 50% 0%, rgba(255, 193, 7, 0.16) 0%, transparent 62%),
+                linear-gradient(rgba(255, 193, 7, 0.035) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 193, 7, 0.035) 1px, transparent 1px);
+            background-size: 100% 100%, 38px 38px, 38px 38px;
+        }
+
+        /* إطار نيون ذهبي متوهج */
+        .gold-neon-border {
+            border: 1.5px solid rgba(255, 193, 7, 0.55);
+            box-shadow: 0 0 28px rgba(255, 179, 0, 0.18);
+        }
+
+        .gold-text-glow {
+            text-shadow: 0 0 22px rgba(255, 193, 7, 0.55);
+        }
+
+        /* انتقال شاشة الدخول */
+        .gate-exit {
+            opacity: 0;
+            transform: scale(1.06);
+            pointer-events: none;
+            transition: all 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+
+        .content-reveal {
+            animation: revealUp 0.85s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        @keyframes revealUp {
+            from { opacity: 0; transform: translateY(28px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* شريط تمرير مخصص */
+        ::-webkit-scrollbar {
+            width: 7px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #0a0a0c;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #FFB300;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="gaming-grid-bg min-h-screen relative selection:bg-hajma-gold selection:text-black">
+
+    <!-- رموز بلايستيشن SVG عائمة في الخلفية -->
+    <div id="floating-symbols" class="fixed inset-0 pointer-events-none overflow-hidden z-0 opacity-20"></div>
+
+    <!-- أزرار علوية سريعة: كتم/تشغيل الصوت + مشاركة سريعة -->
+    <div class="fixed top-4 left-4 right-4 z-50 flex items-center justify-between max-w-2xl mx-auto pointer-events-none">
+        <button id="sound-toggle" onclick="toggleSound()" title="تشغيل أو كتم الصوت"
+            class="pointer-events-auto w-11 h-11 rounded-full bg-hajma-card/90 backdrop-blur-md border border-hajma-gold/50 text-hajma-gold flex items-center justify-center shadow-lg hover:bg-hajma-gold hover:text-black transition-all duration-300 cursor-pointer">
+            <!-- أيقونة الصوت مفعل -->
+            <svg id="sound-on-svg" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+            </svg>
+            <!-- أيقونة الصوت مكتوم -->
+            <svg id="sound-off-svg" class="w-5 h-5 hidden text-gray-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon>
+                <line x1="23" y1="9" x2="17" y2="15"></line>
+                <line x1="17" y1="9" x2="23" y2="15"></line>
+            </svg>
+        </button>
+
+        <button onclick="shareInvitation()" title="مشاركة الدعوة"
+            class="pointer-events-auto px-4 h-11 rounded-full bg-hajma-card/90 backdrop-blur-md border border-hajma-gold/50 text-hajma-gold font-bold text-xs sm:text-sm flex items-center gap-2 shadow-lg hover:bg-hajma-gold hover:text-black transition-all duration-300 cursor-pointer">
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="18" cy="5" r="3"></circle>
+                <circle cx="6" cy="12" r="3"></circle>
+                <circle cx="18" cy="19" r="3"></circle>
+                <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+            </svg>
+            <span>مشاركة الدعوة</span>
+        </button>
+    </div>
+
+    <!-- ========================================================== -->
+    <!-- 1. شاشة الدخول التفاعلية (PRESS START OVERLAY)              -->
+    <!-- ========================================================== -->
+    <div id="intro-gate" class="fixed inset-0 z-40 bg-hajma-black flex flex-col items-center justify-center p-4 text-center overflow-hidden">
+        <!-- توهج خلفي ذهبي -->
+        <div class="absolute w-80 h-80 bg-hajma-gold/20 rounded-full blur-3xl pointer-events-none"></div>
+
+        <div class="relative z-10 max-w-md w-full bg-hajma-dark/95 backdrop-blur-xl rounded-3xl p-6 sm:p-8 gold-neon-border">
+            <!-- أيقونات بلايستيشن الأربعة مرسومة بـ SVG لضمان وضوحها التام -->
+            <div class="flex items-center justify-center gap-5 mb-5">
+                <svg class="w-6 h-6 text-hajma-psGreen drop-shadow-[0_0_8px_rgba(0,230,118,0.85)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round">
+                    <polygon points="12 4 21 20 3 20"></polygon>
+                </svg>
+                <svg class="w-6 h-6 text-hajma-psRed drop-shadow-[0_0_8px_rgba(255,23,68,0.85)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6">
+                    <circle cx="12" cy="12" r="8.5"></circle>
+                </svg>
+                <svg class="w-6 h-6 text-hajma-psBlue drop-shadow-[0_0_8px_rgba(41,121,255,0.85)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round">
+                    <line x1="5" y1="5" x2="19" y2="19"></line>
+                    <line x1="19" y1="5" x2="5" y2="19"></line>
+                </svg>
+                <svg class="w-6 h-6 text-hajma-psPink drop-shadow-[0_0_8px_rgba(245,0,87,0.85)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round">
+                    <rect x="4.5" y="4.5" width="15" height="15" rx="1.5"></rect>
+                </svg>
+            </div>
+
+            <!-- بانر الشعار في شاشة الدخول -->
+            <div class="relative rounded-2xl overflow-hidden border-2 border-hajma-gold/75 shadow-[0_0_25px_rgba(255,193,7,0.3)] mb-5 bg-hajma-black">
+                <img src="GEM_PHOTO_DB089854-19DE-469B-8FAE-4FC51F9E776F_L0_001_B76741EE-F084-4D65-892E-170520E65C0D_8010709D-8DB2-40DF-842B-8F8FBDCB19DD.png" 
+                     alt="هجمة - بلايستيشن وكافيه" 
+                     onerror="this.onerror=null; this.src='https://placehold.co/800x310/0a0a0c/FFC107?text=%D9%87%D8%AC%D9%85%D8%A9+-+%D8%A8%D9%84%D8%A7%D9%8A%D8%B3%D8%AA%D9%8A%D8%B4%D9%86+%D9%88%D9%83%D8%A7%D9%81%D9%8A%D9%87';"
+                     class="w-full h-auto object-cover">
+            </div>
+
+            <!-- أيقونة ذراع تحكم بلايستيشن SVG مخصصة -->
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-hajma-gold/15 border border-hajma-gold/40 text-hajma-gold text-xs sm:text-sm font-bold mb-3">
+                <svg class="w-4 h-4 text-hajma-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                    <line x1="6" y1="12" x2="10" y2="12"></line>
+                    <line x1="8" y1="10" x2="8" y2="14"></line>
+                    <circle cx="15" cy="11" r="1" fill="currentColor"></circle>
+                    <circle cx="18" cy="13" r="1" fill="currentColor"></circle>
+                </svg>
+                <span>دعوة خاصة لحفل الافتتاح الكبير</span>
+            </div>
+
+            <h1 class="text-2xl sm:text-3xl font-black text-white mb-2">
+                هجمة - <span class="text-hajma-gold gold-text-glow">بلايستيشن وكافيه</span>
+            </h1>
+            <p class="text-gray-400 text-sm sm:text-base mb-6 leading-relaxed">
+                اضغط لفتح بطاقة الدعوة الرسمية ليوم الخميس 10/12/2026 واكتشف عرض الافتتاح الحصري
+            </p>
+
+            <!-- زر Press Start الذهبي المتوهج -->
+            <button onclick="openInvitation()" 
+                class="group relative w-full py-4 px-6 rounded-2xl bg-gradient-to-r from-hajma-amber via-hajma-gold to-yellow-300 text-black font-black text-lg sm:text-xl shadow-[0_0_30px_rgba(255,193,7,0.55)] hover:shadow-[0_0_45px_rgba(255,193,7,0.85)] transform hover:-translate-y-0.5 active:scale-95 transition-all duration-300 flex items-center justify-center gap-3 cursor-pointer">
+                <svg class="w-5 h-5 fill-current group-hover:scale-125 transition-transform" viewBox="0 0 24 24">
+                    <polygon points="5 3 19 12 5 21 5 3"></polygon>
+                </svg>
+                <span>اضغط لفتح الدعوة</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ========================================================== -->
+    <!-- 2. المحتوى الرئيسي للدعوة التفاعلية (بطاقة متمركزة)        -->
+    <!-- ========================================================== -->
+    <main id="main-invitation" class="hidden relative z-10 max-w-2xl mx-auto px-4 pt-20 pb-12 space-y-6">
+
+        <!-- قسم الهيدر والبانر الرسمي -->
+        <header class="text-center space-y-4">
+            <div class="relative group rounded-3xl p-1.5 bg-gradient-to-r from-hajma-amber via-hajma-gold to-amber-500 shadow-[0_0_35px_rgba(255,193,7,0.32)]">
+                <div class="relative rounded-[20px] overflow-hidden bg-hajma-black">
+                    <img src="GEM_PHOTO_DB089854-19DE-469B-8FAE-4FC51F9E776F_L0_001_B76741EE-F084-4D65-892E-170520E65C0D_8010709D-8DB2-40DF-842B-8F8FBDCB19DD.png" 
+                         alt="لوجو هجمة - بلايستيشن وكافيه" 
+                         onerror="this.onerror=null; this.src='https://placehold.co/900x340/0a0a0c/FFC107?text=%D9%87%D8%AC%D9%85%D8%A9+-+%D8%A8%D9%84%D8%A7%D9%8A%D8%B3%D8%AA%D9%8A%D8%B4%D9%86+%D9%88%D9%83%D8%A7%D9%81%D9%8A%D9%87';"
+                         class="w-full h-auto object-cover transform group-hover:scale-[1.02] transition-transform duration-500">
+                </div>
+            </div>
+
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full bg-hajma-card border border-hajma-gold/50 shadow-md">
+                <span class="w-2.5 h-2.5 rounded-full bg-hajma-gold animate-ping"></span>
+                <span class="text-hajma-gold font-bold text-xs sm:text-sm tracking-wide">
+                    دعوة رسمية لحضور حفل الافتتاح
+                </span>
+            </div>
+
+            <h1 class="text-2xl sm:text-4xl font-black text-white leading-tight">
+                افتتاح <span class="text-hajma-gold gold-text-glow">هجمة - بلايستيشن وكافيه</span>
+            </h1>
+            <p class="text-gray-300 text-sm sm:text-base max-w-lg mx-auto leading-relaxed">
+                أقوى تجربة جيمنج وأجواء كافيه استثنائية في منفلوط! بنستناكم تنورونا وتشاركونا فرحة الافتتاح بتحديات نارية وعروض حصرية لكل الحضور.
+            </p>
+        </header>
+
+        <!-- قسم موعد الافتتاح والعدّاد التنازلي الحي -->
+        <section class="bg-hajma-dark/95 backdrop-blur-md rounded-3xl p-5 sm:p-7 gold-neon-border text-center">
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3 mb-5">
+                <div class="w-11 h-11 rounded-2xl bg-hajma-gold/15 border border-hajma-gold/40 flex items-center justify-center text-hajma-gold">
+                    <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+                        <line x1="16" y1="2" x2="16" y2="6"></line>
+                        <line x1="8" y1="2" x2="8" y2="6"></line>
+                        <line x1="3" y1="10" x2="21" y2="10"></line>
+                        <path d="M9 16l2 2 4-4"></path>
+                    </svg>
+                </div>
+                <div>
+                    <p class="text-gray-400 text-xs sm:text-sm font-semibold">موعد الافتتاح الرسمي</p>
+                    <h2 class="text-xl sm:text-2xl font-black text-hajma-gold">
+                        يوم الخميس 10 / 12 / 2026
+                    </h2>
+                </div>
+            </div>
+
+            <!-- العدّاد التنازلي -->
+            <div class="grid grid-cols-4 gap-2 sm:gap-3 max-w-md mx-auto">
+                <div class="bg-hajma-card rounded-2xl p-3 border border-white/10">
+                    <span id="cd-days" class="block text-2xl sm:text-3xl font-black text-hajma-gold">00</span>
+                    <span class="text-xs text-gray-400 font-bold">يوم</span>
+                </div>
+                <div class="bg-hajma-card rounded-2xl p-3 border border-white/10">
+                    <span id="cd-hours" class="block text-2xl sm:text-3xl font-black text-white">00</span>
+                    <span class="text-xs text-gray-400 font-bold">ساعة</span>
+                </div>
+                <div class="bg-hajma-card rounded-2xl p-3 border border-white/10">
+                    <span id="cd-minutes" class="block text-2xl sm:text-3xl font-black text-white">00</span>
+                    <span class="text-xs text-gray-400 font-bold">دقيقة</span>
+                </div>
+                <div class="bg-hajma-card rounded-2xl p-3 border border-hajma-gold/50">
+                    <span id="cd-seconds" class="block text-2xl sm:text-3xl font-black text-hajma-gold">00</span>
+                    <span class="text-xs text-gray-400 font-bold">ثانية</span>
+                </div>
+            </div>
+            <p id="countdown-status" class="text-xs text-gray-400 mt-3.5 font-semibold">
+                العد التنازلي لبداية المتعة والتحدي!
+            </p>
+        </section>
+
+        <!-- بطاقة عرض الافتتاح الحصري + مولد تذكرة VIP -->
+        <section class="relative rounded-3xl p-1 bg-gradient-to-br from-hajma-gold via-hajma-amber to-amber-700 shadow-[0_0_35px_rgba(255,193,7,0.28)] animate-glow">
+            <div class="bg-hajma-black rounded-[22px] p-5 sm:p-7 space-y-6">
+                <!-- تفاصيل العرض -->
+                <div class="text-center space-y-2.5">
+                    <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gradient-to-r from-hajma-amber to-hajma-gold text-black font-black text-xs sm:text-sm shadow-md">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                            <path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5zm14 3c0 .6-.4 1-1 1H6c-.6 0-1-.4-1-1v-1h14v1z"></path>
+                        </svg>
+                        <span>عرض الافتتاح الخاص</span>
+                    </div>
+
+                    <h2 class="text-2xl sm:text-3xl font-black text-white leading-snug">
+                        عرض الافتتاح: <span class="text-hajma-gold gold-text-glow">احجز ساعتين تاخد الساعة التالتة هدية</span>
+                    </h2>
+
+                    <div class="pt-1">
+                        <button onclick="copyOfferCode()" 
+                            class="inline-flex items-center gap-2 px-4 py-2 rounded-xl bg-hajma-card border border-hajma-gold/50 text-hajma-gold font-bold text-xs sm:text-sm hover:bg-hajma-gold/15 active:scale-95 transition-all cursor-pointer">
+                            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                            </svg>
+                            <span>كود العرض: <strong dir="ltr">HAJMA-VIP</strong> (اضغط للنسخ)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- مولد تذكرة الافتتاح VIP -->
+                <div class="bg-hajma-dark/90 rounded-2xl p-4 sm:p-5 border border-white/10 space-y-4">
+                    <div class="text-center">
+                        <h3 class="text-lg sm:text-xl font-black text-white">استخرج تذكرة الـ VIP باسمك</h3>
+                        <p class="text-gray-400 text-xs sm:text-sm mt-0.5">اكتب اسمك وعدد اللاعبين لتفعيل عرض الافتتاح فوراً</p>
+                    </div>
+
+                    <form onsubmit="generateVipTicket(event)" class="space-y-3">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <label for="vip-guest-name" class="block text-xs text-gray-400 font-bold mb-1">الاسم أو لقب الفريق</label>
+                                <input type="text" id="vip-guest-name" required placeholder="مثال: أحمد محمد"
+                                    class="w-full bg-hajma-black border border-white/15 rounded-xl px-4 py-3 text-white text-sm placeholder-gray-500 focus:outline-none focus:border-hajma-gold transition-colors">
+                            </div>
+
+                            <div>
+                                <label for="vip-players-count" class="block text-xs text-gray-400 font-bold mb-1">عدد اللاعبين</label>
+                                <select id="vip-players-count"
+                                    class="w-full bg-hajma-black border border-white/15 rounded-xl px-4 py-3 text-white text-sm focus:outline-none focus:border-hajma-gold transition-colors">
+                                    <option value="2 لاعبين (1 ضد 1)">2 لاعبين (1 ضد 1)</option>
+                                    <option value="4 لاعبين (2 ضد 2)">4 لاعبين (2 ضد 2)</option>
+                                    <option value="لاعب فردي">لاعب فردي</option>
+                                    <option value="مجموعة أصدقاء (5+)">مجموعة أصدقاء (5+)</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <button type="submit" 
+                            class="w-full py-3.5 px-6 rounded-xl bg-gradient-to-r from-hajma-amber to-hajma-gold text-black font-black text-base shadow-lg hover:brightness-110 active:scale-95 transition-all flex items-center justify-center gap-2.5 cursor-pointer">
+                            <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M2 9a3 3 0 0 1 0 6v2a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2v-2a3 3 0 0 1 0-6V7a2 2 0 0 0-2-2H4a2 2 0 0 0-2 2Z"></path>
+                                <path d="M13 5v2"></path>
+                                <path d="M13 17v2"></path>
+                                <path d="M13 11v2"></path>
+                            </svg>
+                            <span>استخراج تذكرة الافتتاح VIP</span>
+                        </button>
+                    </form>
+
+                    <!-- بطاقة التذكرة الرقمية المولدة -->
+                    <div id="vip-ticket-result" class="hidden pt-2">
+                        <div class="relative rounded-2xl bg-gradient-to-br from-[#141418] via-[#1f1f27] to-[#121216] border-2 border-hajma-gold p-5 shadow-[0_0_25px_rgba(255,193,7,0.25)]">
+                            <!-- رأس التذكرة -->
+                            <div class="flex items-center justify-between border-b border-dashed border-hajma-gold/40 pb-3.5 mb-3.5">
+                                <div class="flex items-center gap-2.5">
+                                    <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-hajma-amber to-hajma-gold text-black flex items-center justify-center">
+                                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                                            <rect x="2" y="6" width="20" height="12" rx="4"></rect>
+                                            <line x1="6" y1="12" x2="10" y2="12"></line>
+                                            <line x1="8" y1="10" x2="8" y2="14"></line>
+                                            <circle cx="15" cy="11" r="1" fill="currentColor"></circle>
+                                            <circle cx="18" cy="13" r="1" fill="currentColor"></circle>
+                                        </svg>
+                                    </div>
+                                    <div>
+                                        <h4 class="font-black text-hajma-gold text-base">تذكرة افتتاح VIP</h4>
+                                        <p class="text-[11px] text-gray-400">هجمة - بلايستيشن وكافيه</p>
+                                    </div>
+                                </div>
+                                <span dir="ltr" class="px-3 py-1 rounded-lg bg-hajma-gold/15 text-hajma-gold font-mono text-xs font-black border border-hajma-gold/40">
+                                    HAJMA-VIP
+                                </span>
+                            </div>
+
+                            <!-- بيانات التذكرة -->
+                            <div class="grid grid-cols-2 gap-3 text-xs sm:text-sm mb-4">
+                                <div>
+                                    <span class="text-gray-400 block text-[11px]">اسم الضيف:</span>
+                                    <strong id="ticket-out-name" class="text-white text-base font-black">---</strong>
+                                </div>
+                                <div>
+                                    <span class="text-gray-400 block text-[11px]">عدد اللاعبين:</span>
+                                    <strong id="ticket-out-players" class="text-hajma-gold font-bold">---</strong>
+                                </div>
+                                <div>
+                                    <span class="text-gray-400 block text-[11px]">موعد الافتتاح:</span>
+                                    <strong class="text-white font-bold">الخميس 10/12/2026</strong>
+                                </div>
+                                <div>
+                                    <span class="text-gray-400 block text-[11px]">العرض المفعّل:</span>
+                                    <strong class="text-hajma-gold font-bold">ساعتين + التالتة هدية</strong>
+                                </div>
+                            </div>
+
+                            <!-- أزرار التذكرة -->
+                            <div class="pt-3 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-2.5">
+                                <span class="text-[11px] text-gray-400">
+                                    خذ لقطة شاشة (Screenshot) أو انسخ التذكرة لإبرازها عند الدخول
+                                </span>
+                                <button type="button" onclick="copyTicketDetails()" 
+                                    class="w-full sm:w-auto px-4 py-2 rounded-xl bg-hajma-gold text-black font-black text-xs hover:brightness-110 active:scale-95 transition-all inline-flex items-center justify-center gap-1.5 cursor-pointer shrink-0">
+                                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                    </svg>
+                                    <span>نسخ بيانات التذكرة</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- قسم العنوان والموقع -->
+        <section class="bg-hajma-dark/95 backdrop-blur-md rounded-3xl p-5 sm:p-7 gold-neon-border space-y-4">
+            <div class="flex items-center justify-between gap-3">
+                <div class="flex items-center gap-3">
+                    <div class="w-11 h-11 rounded-2xl bg-gradient-to-br from-hajma-amber to-hajma-gold text-black flex items-center justify-center shadow-md shrink-0">
+                        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                    </div>
+                    <div>
+                        <span class="text-xs text-hajma-gold font-bold">موقعنا</span>
+                        <h3 class="text-lg sm:text-xl font-black text-white">العنوان بالتفصيل</h3>
+                    </div>
+                </div>
+
+                <span class="px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs text-gray-300 font-semibold">
+                    أسيوط - منفلوط
+                </span>
+            </div>
+
+            <div class="bg-hajma-card rounded-2xl p-4 sm:p-5 border border-hajma-gold/35">
+                <p id="exact-address" class="text-base sm:text-lg font-extrabold text-white leading-relaxed">
+                    أسيوط - منفلوط - بجوار خير زمان - أسفل معمل البرج
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <button onclick="copyAddress()" 
+                    class="py-3.5 px-5 rounded-2xl bg-hajma-card border border-hajma-gold/55 text-hajma-gold font-bold text-sm hover:bg-hajma-gold hover:text-black active:scale-95 transition-all flex items-center justify-center gap-2 cursor-pointer">
+                    <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                        <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                    </svg>
+                    <span>نسخ العنوان</span>
+                </button>
+
+                <a href="https://www.google.com/maps/search/?api=1&query=منفلوط+أسيوط+بجوار+خير+زمان" target="_blank" rel="noopener noreferrer"
+                    class="py-3.5 px-5 rounded-2xl bg-white/10 border border-white/15 text-white font-bold text-sm hover:bg-white/20 active:scale-95 transition-all flex items-center justify-center gap-2">
+                    <svg class="w-4 h-4 text-hajma-gold" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                        <polygon points="1 6 1 22 8 18 16 22 23 18 23 2 16 6 8 2 1 6"></polygon>
+                        <line x1="8" y1="2" x2="8" y2="18"></line>
+                        <line x1="16" y1="6" x2="16" y2="22"></line>
+                    </svg>
+                    <span>فتح الموقع على الخريطة</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- شريط مشاركة الدعوة مع الأصدقاء -->
+        <section class="bg-hajma-card/90 rounded-3xl p-5 border border-hajma-gold/30 text-center space-y-3">
+            <p class="text-sm text-gray-300 font-bold">
+                ابعت الدعوة لصحابك وجهّزوا تحديات الافتتاح سوا
+            </p>
+            <button onclick="shareInvitation()" 
+                class="w-full sm:w-auto px-8 py-4 rounded-2xl bg-gradient-to-r from-hajma-amber to-hajma-gold text-black font-black text-base shadow-[0_0_25px_rgba(255,193,7,0.35)] hover:brightness-110 active:scale-95 transition-all inline-flex items-center justify-center gap-2.5 cursor-pointer">
+                <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="18" cy="5" r="3"></circle>
+                    <circle cx="6" cy="12" r="3"></circle>
+                    <circle cx="18" cy="19" r="3"></circle>
+                    <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+                    <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+                </svg>
+                <span>شارك الدعوة مع صحابك</span>
+            </button>
+        </section>
+
+        <!-- الفوتر -->
+        <footer class="text-center pt-2 pb-4 space-y-3">
+            <div class="flex items-center justify-center gap-4">
+                <svg class="w-4 h-4 text-hajma-psGreen" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+                    <polygon points="12 4 21 20 3 20"></polygon>
+                </svg>
+                <svg class="w-4 h-4 text-hajma-psRed" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                    <circle cx="12" cy="12" r="8.5"></circle>
+                </svg>
+                <svg class="w-4 h-4 text-hajma-psBlue" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round">
+                    <line x1="5" y1="5" x2="19" y2="19"></line>
+                    <line x1="19" y1="5" x2="5" y2="19"></line>
+                </svg>
+                <svg class="w-4 h-4 text-hajma-psPink" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+                    <rect x="4.5" y="4.5" width="15" height="15" rx="1.5"></rect>
+                </svg>
+            </div>
+            <p class="text-gray-500 text-xs">
+                جميع الحقوق محفوظة 2026 <span class="text-hajma-gold font-bold">هجمة - بلايستيشن وكافيه</span>
+            </p>
+        </footer>
+    </main>
+
+    <!-- صندوق إشعارات مخصص (Toast Notification) -->
+    <div id="toast-box" class="fixed bottom-5 right-4 left-4 sm:left-auto sm:w-96 z-50 transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none">
+        <div class="bg-hajma-card border-2 border-hajma-gold text-white px-5 py-3.5 rounded-2xl shadow-[0_10px_30px_rgba(0,0,0,0.85)] flex items-center gap-3">
+            <svg class="w-5 h-5 text-hajma-gold shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
+                <polyline points="22 4 12 14.01 9 11.01"></polyline>
+            </svg>
+            <span id="toast-message" class="text-xs sm:text-sm font-bold">تم بنجاح!</span>
+        </div>
+    </div>
+
+    <!-- ========================================================== -->
+    <!-- JavaScript للتفاعلية والمؤثرات الصوتية والعدّاد والمشاركة    -->
+    <!-- ========================================================== -->
+    <script>
+        // 1. نظام المؤثرات الصوتية باستخدام Web Audio API
+        let soundEnabled = true;
+        let audioCtx = null;
+
+        function playTone(freq = 520, type = 'sine', duration = 0.12) {
+            if (!soundEnabled) return;
+            try {
+                if (!audioCtx) {
+                    audioCtx = new (window.AudioContext || window.webkitAudioContext)();
+                }
+                if (audioCtx.state === 'suspended') {
+                    audioCtx.resume();
+                }
+                const osc = audioCtx.createOscillator();
+                const gain = audioCtx.createGain();
+                osc.type = type;
+                osc.frequency.setValueAtTime(freq, audioCtx.currentTime);
+                gain.gain.setValueAtTime(0.08, audioCtx.currentTime);
+                gain.gain.exponentialRampToValueAtTime(0.001, audioCtx.currentTime + duration);
+                osc.connect(gain);
+                gain.connect(audioCtx.destination);
+                osc.start();
+                osc.stop(audioCtx.currentTime + duration);
+            } catch (e) {
+                // تجاهل في حال حظر الصوت تلقائياً
+            }
+        }
+
+        function playStartupSound() {
+            playTone(440, 'triangle', 0.14);
+            setTimeout(() => playTone(554.37, 'triangle', 0.14), 85);
+            setTimeout(() => playTone(659.25, 'triangle', 0.22), 170);
+            setTimeout(() => playTone(880, 'sine', 0.36), 265);
+        }
+
+        function toggleSound() {
+            soundEnabled = !soundEnabled;
+            const onSvg = document.getElementById('sound-on-svg');
+            const offSvg = document.getElementById('sound-off-svg');
+            if (soundEnabled) {
+                onSvg.classList.remove('hidden');
+                offSvg.classList.add('hidden');
+                playTone(620, 'sine', 0.1);
+                showToast('تم تفعيل المؤثرات الصوتية');
+            } else {
+                onSvg.classList.add('hidden');
+                offSvg.classList.remove('hidden');
+                showToast('تم كتم المؤثرات الصوتية');
+            }
+        }
+
+        // 2. توليد رموز البلايستيشن SVG العائمة في الخلفية
+        function createFloatingSymbols() {
+            const container = document.getElementById('floating-symbols');
+            const shapes = [
+                {
+                    color: '#00E676',
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><polygon points="12 4 21 20 3 20"></polygon></svg>'
+                },
+                {
+                    color: '#FF1744',
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="8.5"></circle></svg>'
+                },
+                {
+                    color: '#2979FF',
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><line x1="5" y1="5" x2="19" y2="19"></line><line x1="19" y1="5" x2="5" y2="19"></line></svg>'
+                },
+                {
+                    color: '#F50057',
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><rect x="4.5" y="4.5" width="15" height="15" rx="1.5"></rect></svg>'
+                },
+                {
+                    color: '#FFC107',
+                    svg: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"><polygon points="12 4 21 20 3 20"></polygon></svg>'
+                }
+            ];
+
+            for (let i = 0; i < 16; i++) {
+                const item = shapes[i % shapes.length];
+                const el = document.createElement('div');
+                const size = Math.floor(Math.random() * 16) + 18;
+                el.innerHTML = item.svg;
+                el.style.position = 'absolute';
+                el.style.color = item.color;
+                el.style.width = `${size}px`;
+                el.style.height = `${size}px`;
+                el.style.top = `${Math.random() * 100}%`;
+                el.style.left = `${Math.random() * 100}%`;
+                el.style.animation = `float ${5 + Math.random() * 6}s ease-in-out infinite`;
+                el.style.animationDelay = `${Math.random() * 4}s`;
+                container.appendChild(el);
+            }
+        }
+
+        // 3. فتح الدعوة من شاشة البداية
+        function openInvitation() {
+            playStartupSound();
+            const gate = document.getElementById('intro-gate');
+            const main = document.getElementById('main-invitation');
+
+            gate.classList.add('gate-exit');
+            setTimeout(() => {
+                gate.style.display = 'none';
+                main.classList.remove('hidden');
+                main.classList.add('content-reveal');
+            }, 550);
+        }
+
+        // 4. العدّاد التنازلي ليوم الخميس 10/12/2026
+        function initCountdown() {
+            const targetDate = new Date('2026-12-10T16:00:00').getTime();
+
+            function updateTimer() {
+                const now = new Date().getTime();
+                const diff = targetDate - now;
+
+                if (diff <= 0) {
+                    document.getElementById('cd-days').textContent = '00';
+                    document.getElementById('cd-hours').textContent = '00';
+                    document.getElementById('cd-minutes').textContent = '00';
+                    document.getElementById('cd-seconds').textContent = '00';
+                    document.getElementById('countdown-status').textContent = 'الافتتاح بدأ الآن! مستنيينكم تنورونا في هجمة!';
+                    document.getElementById('countdown-status').classList.add('text-hajma-gold');
+                    return;
+                }
+
+                const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+                const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+                const minutes = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+                const seconds = Math.floor((diff % (1000 * 60)) / 1000);
+
+                document.getElementById('cd-days').textContent = String(days).padStart(2, '0');
+                document.getElementById('cd-hours').textContent = String(hours).padStart(2, '0');
+                document.getElementById('cd-minutes').textContent = String(minutes).padStart(2, '0');
+                document.getElementById('cd-seconds').textContent = String(seconds).padStart(2, '0');
+            }
+
+            updateTimer();
+            setInterval(updateTimer, 1000);
+        }
+
+        // 5. استخراج تذكرة VIP الرقمية
+        let currentTicketData = '';
+
+        function generateVipTicket(event) {
+            event.preventDefault();
+            const nameInput = document.getElementById('vip-guest-name');
+            const playersSelect = document.getElementById('vip-players-count');
+
+            const guestName = nameInput.value.trim();
+            const playersCount = playersSelect.value;
+
+            if (!guestName) {
+                playTone(260, 'sawtooth', 0.14);
+                showToast('من فضلك اكتب اسمك أولاً');
+                nameInput.focus();
+                return;
+            }
+
+            document.getElementById('ticket-out-name').textContent = guestName;
+            document.getElementById('ticket-out-players').textContent = playersCount;
+
+            currentTicketData = `تذكرة افتتاح VIP - هجمة بلايستيشن وكافيه\nالاسم: ${guestName}\nعدد اللاعبين: ${playersCount}\nالموعد: يوم الخميس 10/12/2026\nكود العرض: HAJMA-VIP (احجز ساعتين تاخد الساعة التالتة هدية)\nالعنوان: أسيوط - منفلوط - بجوار خير زمان - أسفل معمل البرج`;
+
+            const ticketWrapper = document.getElementById('vip-ticket-result');
+            ticketWrapper.classList.remove('hidden');
+            ticketWrapper.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+            playStartupSound();
+            showToast('تم استخراج تذكرة الافتتاح VIP بنجاح!');
+        }
+
+        // 6. أدوات النسخ (باستخدام document.execCommand لضمان التوافق داخل الإطارات والمتصفحات)
+        function copyToClipboard(text, successMessage) {
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+            try {
+                document.execCommand('copy');
+                playTone(720, 'sine', 0.12);
+                showToast(successMessage);
+            } catch (err) {
+                showToast('يرجى نسخ النص يدوياً');
+            }
+            document.body.removeChild(textarea);
+        }
+
+        function copyAddress() {
+            const addr = "أسيوط - منفلوط - بجوار خير زمان - أسفل معمل البرج";
+            copyToClipboard(addr, 'تم نسخ العنوان بنجاح!');
+        }
+
+        function copyOfferCode() {
+            copyToClipboard('HAJMA-VIP', 'تم نسخ كود العرض: HAJMA-VIP');
+        }
+
+        function copyTicketDetails() {
+            if (!currentTicketData) return;
+            copyToClipboard(currentTicketData, 'تم نسخ بيانات تذكرة الـ VIP بنجاح!');
+        }
+
+        // 7. مشاركة الدعوة عبر Web Share API أو النسخ التلقائي للرابط والبيانات
+        function shareInvitation() {
+            const pageUrl = window.location.href;
+            const shareTitle = 'دعوة افتتاح هجمة - بلايستيشن وكافيه';
+            const shareText = `دعوة رسمية لحضور افتتاح هجمة - بلايستيشن وكافيه\nالموعد: يوم الخميس 10/12/2026\nعرض الافتتاح: احجز ساعتين تاخد الساعة التالتة هدية\nالعنوان: أسيوط - منفلوط - بجوار خير زمان - أسفل معمل البرج`;
+
+            if (navigator.share) {
+                navigator.share({
+                    title: shareTitle,
+                    text: shareText,
+                    url: pageUrl
+                }).catch(() => {});
+            } else {
+                const fallbackCopy = pageUrl.startsWith('http')
+                    ? `${shareText}\nرابط الدعوة: ${pageUrl}`
+                    : shareText;
+                copyToClipboard(fallbackCopy, 'تم نسخ رابط وتفاصيل الدعوة لمشاركتها مع أصدقائك!');
+            }
+        }
+
+        // 8. إظهار الإشعارات المنبثقة
+        let toastTimer;
+        function showToast(message) {
+            const box = document.getElementById('toast-box');
+            const msgEl = document.getElementById('toast-message');
+            msgEl.textContent = message;
+
+            box.classList.remove('translate-y-24', 'opacity-0');
+            clearTimeout(toastTimer);
+            toastTimer = setTimeout(() => {
+                box.classList.add('translate-y-24', 'opacity-0');
+            }, 3200);
+        }
+
+        window.addEventListener('DOMContentLoaded', () => {
+            createFloatingSymbols();
+            initCountdown();
+        });
+    </script>
+</body>
+</html>
